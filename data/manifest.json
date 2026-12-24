@@ -1,0 +1,167 @@
+{
+ "v": 2,
+ "kdf": {
+  "salt": "iUCLyk1AuEcoYQB+eBRaAg==",
+  "iter": 310000,
+  "hash": "SHA-256"
+ },
+ "check": "rPhIz9kqyiz51kq3y4Lv0I6vHf9m4Z+Al/4RRclIhC2k",
+ "files": {
+  "eq": {
+   "parts": [
+    {
+     "f": "data/eq.h.bin",
+     "h": "c130ff54ef282a499604512f3852cb6e9ce0a53d1293ede0a7f00c4e96ff008a",
+     "bytes": 3820323
+    },
+    {
+     "f": "data/eq.c.bin",
+     "h": "639a2f2f48c86f1310aadb3ada042732cfd207416fbe7de6e2c6a6156f550a64",
+     "bytes": 167650
+    }
+   ],
+   "h": "30073e1f689849a51723907fd364842034b8c806337d1ba89a748c299e21ba2c",
+   "cut": "2026-01-01"
+  },
+  "ffx": {
+   "parts": [
+    {
+     "f": "data/ffx.h.bin",
+     "h": "f25b8ef79328fbf0f79f5bcf23094521447680b61bed94195bbfb65852317953",
+     "bytes": 435823
+    },
+    {
+     "f": "data/ffx.c.bin",
+     "h": "06f9fa02bfb4a154eab8ff94e1fda16634d96c21b9e89b44d157721d0a7fa961",
+     "bytes": 151522
+    }
+   ],
+   "h": "4d1e76e963f6b015c7ff23b1d759d55165b5655766aac2738f661a86a898c980",
+   "cut": "2026-01-01"
+  },
+  "frn": {
+   "parts": [
+    {
+     "f": "data/frn.h.bin",
+     "h": "0abcb127dcaa6ec6d7c57850188e02737b7960d623d4ffd09608b4b1fafb70a5",
+     "bytes": 1070398
+    },
+    {
+     "f": "data/frn.c.bin",
+     "h": "5c25aafc348bb316aedde18bb5b3495d2902677762712704ea03e38d2b0cb532",
+     "bytes": 113998
+    }
+   ],
+   "h": "9620bc30148e2824ca0c70a55c08ba5fe246b428bcfee357a411cb17cf4d6352",
+   "cut": "2026-01-01"
+  },
+  "fwd": {
+   "parts": [
+    {
+     "f": "data/fwd.h.bin",
+     "h": "3717467a1a26359ef9d43554ff165da66eaf5cd4d69c58385a3bbdc32f69a135",
+     "bytes": 429147
+    },
+    {
+     "f": "data/fwd.c.bin",
+     "h": "4ffa2031681b06d6f6731b1506adf221ea08443892817fced608d107ae999e91",
+     "bytes": 71892
+    }
+   ],
+   "h": "601f89acda490dc7c44b5a62374492428a9ba99a36518f587b9011d65e825ad3",
+   "cut": "2026-01-01"
+  },
+  "fx": {
+   "parts": [
+    {
+     "f": "data/fx.h.bin",
+     "h": "c9146422d65a38b398f7ba3fa933460b305d083160c40f89fa52f06dd88fe603",
+     "bytes": 1836372
+    },
+    {
+     "f": "data/fx.c.bin",
+     "h": "7051ea7a3b0398c410be49f3458594c19e0f13c8bb2637fe76839a9a32013a90",
+     "bytes": 96715
+    }
+   ],
+   "h": "d419043b4036274014bea9f7d053d41d456fa079b2aea90cacbd3cd73eded8e2",
+   "cut": "2026-01-01"
+  },
+  "govt": {
+   "parts": [
+    {
+     "f": "data/govt.h.bin",
+     "h": "213ae4b7edd54d7f751f6c13e1aadde086187f02de1a64711b9d82162b1449fc",
+     "bytes": 1646906
+    },
+    {
+     "f": "data/govt.c.bin",
+     "h": "e20bcba90d44f641c837990de1366d7906528623a0cc9bc1cb074e1dcefc2a78",
+     "bytes": 78288
+    }
+   ],
+   "h": "17cdf3c64d0cd5b8633f3e47b49ae4fed6dab5c2dc557b9eaafc840234395fde",
+   "cut": "2026-01-01"
+  },
+  "govt_long": {
+   "f": "data/govt_long.bin",
+   "h": "51404a2a8726fb654cd189741915e246eb584109e988933e04c1cd25d40fdc55",
+   "bytes": 54
+  },
+  "krw": {
+   "parts": [
+    {
+     "f": "data/krw.h.bin",
+     "h": "7cbd1b84466e0f6e332b29b505c8a2fa63229a6aa40d112b4ef7684743c5d5a9",
+     "bytes": 2452435
+    },
+    {
+     "f": "data/krw.c.bin",
+     "h": "e029d3ffaedd46ca1de33e4340a19dc076b0425655a33c0719ccacea28f53028",
+     "bytes": 117895
+    }
+   ],
+   "h": "2598816ed29e5a9285fbaedb329e8236e6733e8e9f4ea3eb86fb1e98e956458f",
+   "cut": "2026-01-01"
+  },
+  "mpc": {
+   "f": "data/mpc.bin",
+   "h": "31db7dc3171507b0b7fc2fba7b4c828fc5216d0c9d1f4b12796b5bf964a15920",
+   "bytes": 128258
+  },
+  "policy": {
+   "parts": [
+    {
+     "f": "data/policy.h.bin",
+     "h": "9aa005d0cfff16a56954ec1cf6e196d185836b4e7406adcba05527fa0cd6ed97",
+     "bytes": 79924
+    },
+    {
+     "f": "data/policy.c.bin",
+     "h": "47548dcb449c9b29b71c275bb968f425188567a06137fa581c786c6b2b0a8b65",
+     "bytes": 2681
+    }
+   ],
+   "h": "d39e1c8da35eecb71c0b28d3c42af81bbbf5e792ffacd868c93a99298c53bf57",
+   "cut": "2026-01-01"
+  },
+  "swap": {
+   "parts": [
+    {
+     "f": "data/swap.h.bin",
+     "h": "0c1df9148696502ad957936850a55219c53f0a22c424fb1a459480ce4c47e027",
+     "bytes": 420617
+    },
+    {
+     "f": "data/swap.c.bin",
+     "h": "1285cc1554648d3054133d9b5b8f6a2fe616cf142e4ce312256a6c33cc815ed0",
+     "bytes": 84099
+    }
+   ],
+   "h": "8984a1dfa59a6d2d5d43b1e4a0f8e0a769efd8e3fa9d531c167fc8887185b060",
+   "cut": "2026-01-01"
+  }
+ },
+ "asof": "2026-12-23",
+ "published": "2026-12-24T09:43:51+09:00"
+}
